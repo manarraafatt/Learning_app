@@ -12,7 +12,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/one.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/one.mp3",
   ),
   Item(
     enName: "Two",
@@ -20,7 +20,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/two.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/two.mp3",
   ),
   Item(
     enName: "Three",
@@ -28,7 +28,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/three.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/three.mp3",
   ),
   Item(
     enName: "Four",
@@ -36,7 +36,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/four.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/four.mp3",
   ),
   Item(
     enName: "Five",
@@ -44,7 +44,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/five.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/five.mp3",
   ),
   Item(
     enName: "Six",
@@ -52,7 +52,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/six.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/six.mp3",
   ),
   Item(
     enName: "Seven",
@@ -60,7 +60,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/seven.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/seven.mp3",
   ),
   Item(
     enName: "Eight",
@@ -68,7 +68,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/eight.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/eight.mp3",
   ),
   Item(
     enName: "Nine",
@@ -76,7 +76,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/nine.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/nine.mp3",
   ),
   Item(
     enName: "Ten",
@@ -84,7 +84,7 @@ class NumbersPage extends StatelessWidget {
     imagePath: "images/numbers/ten.png",
     color: Color(0XFF8EB9DF),
     imageColor: Color(0XFFEFF5F9),
-    sound: "",
+    sound: "assets/sounds/numbers/ten.mp3",
   ),
 ];
 
