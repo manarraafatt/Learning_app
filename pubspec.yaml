@@ -67,6 +67,7 @@ flutter:
     - assets/images/profile/
     - assets/sounds/numbers/
     - assets/sounds/phrases/
+    - assets/sounds/family_members/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

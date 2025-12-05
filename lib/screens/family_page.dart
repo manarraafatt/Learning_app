@@ -12,7 +12,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_father.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/father.mp3"
     ),
     Item(
       enName: "Mother",
@@ -20,7 +20,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_mother.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/mother.mp3"
     ),
     Item(
       enName: "Grandfather",
@@ -28,7 +28,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_grandfather.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/grandfather.mp3"
     ),
     Item(
       enName: "Grandmother",
@@ -36,7 +36,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_grandmother.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/grandmother.mp3"
     ),
     Item(
       enName: "Older Brother",
@@ -44,7 +44,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_older_brother.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/older_brother.mp3"
     ),
     Item(
       enName: "Older Sister",
@@ -52,14 +52,14 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_older_sister.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/older_sister.mp3"
     ),
     Item(
       enName: "Younger Brother",
       itName: "Fratello Minore",
       imagePath: "assets/images/family_members/family_younger_brother.png",
       color: Color(0XFFC3BBDE),
-      sound: "",
+      sound: "sounds/family_members/younger_brother.mp3",
       imageColor: Color(0XFFE8E2EB),
     ),
     Item(
@@ -68,7 +68,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_younger_sister.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/younger_sister.mp3"
     ),
     Item(
       enName: "Son",
@@ -76,7 +76,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "assets/images/family_members/family_son.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/son.mp3"
     ),
     Item(
       enName: "Daughter",
@@ -84,7 +84,7 @@ class FamilyPage extends StatelessWidget {
       imagePath: "images/family_members/family_daughter.png",
       color: Color(0XFFC3BBDE),
       imageColor: Color(0XFFE8E2EB),
-      sound: ""
+      sound: "sounds/family_members/daughter.mp3"
     ),
   ];
 
