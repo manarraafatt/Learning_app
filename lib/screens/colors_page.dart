@@ -12,7 +12,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_black.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/black.mp3",
   ),
   Item(
     enName: "Brown",
@@ -20,7 +20,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_brown.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/brown.mp3",
   ),
   Item(
     enName: "Dusty Yellow",
@@ -28,7 +28,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_dusty_yellow.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/dusty_yellow.mp3",
   ),
   Item(
     enName: "Gray",
@@ -36,7 +36,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_gray.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/gray.mp3",
   ),
   Item(
     enName: "Green",
@@ -44,7 +44,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_green.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/olors/green.mp3",
   ),
   Item(
     enName: "Red",
@@ -52,7 +52,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_red.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/red.mp3",
   ),
   Item(
     enName: "White",
@@ -60,7 +60,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/color_white.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/white.mp3",
   ),
   Item(
     enName: "Yellow",
@@ -68,7 +68,7 @@ class ColorsPage extends StatelessWidget {
     imagePath: "images/colors/yellow.png",
     color: Color(0XFFF8D374),
     imageColor: Color(0XFFFFF3D9),
-    sound: "",
+    sound: "sounds/colors/yellow.mp3",
   ),
 ];
 
